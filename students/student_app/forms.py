@@ -8,7 +8,7 @@ class StudentForm(forms.ModelForm):
 
     class Meta:
         model = Student
-        fields = ['first_name', 'email', 'grade']  # grade du Student
+        fields = ['grade']  # Seul le champ grade appartient au modèle Student
 
     def __init__(self, *args, **kwargs):
         super(StudentForm, self).__init__(*args, **kwargs)

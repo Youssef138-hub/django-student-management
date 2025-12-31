@@ -1,0 +1,17 @@
+# Environnement virtuel
+antigravity/
+venv/
+env/
+
+# Django
+__pycache__/
+*.pyc
+db.sqlite3
+staticfiles/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
